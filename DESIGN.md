@@ -144,7 +144,9 @@ Use the `:root` variables in `style.css`; do not write colours directly into HTM
 
 ## 12. Change log
 
-- 2026-12-10: Added Carbohydrate Simulation Lab 1.0 (`ugurlab/carbohydrate-simulation-lab`) to Study Hall: structures and stereochemistry, ring forms (Haworth and chair), mutarotation, disaccharides, polysaccharide digestion, derivatives and an unknown-sugar test bench for undergraduates. English/Turkish switch (section 2 exception). Used online at `/carbohydrate-simulation-lab/app/` with a ZIP for offline use; no third-party code.
+- 2026-12-10 (2): Carbohydrate Simulation Lab 1.1 removes the Mutarotation section at Ugur’s request; the lab now has six sections.
+
+- 2026-12-10: Added Carbohydrate Simulation Lab 1.0 (`ugurlab/carbohydrate-simulation-lab`) to Study Hall: structures and stereochemistry, ring forms (Haworth and chair), disaccharides, polysaccharide digestion, derivatives and an unknown-sugar test bench for undergraduates. English/Turkish switch (section 2 exception). Used online at `/carbohydrate-simulation-lab/app/` with a ZIP for offline use; no third-party code.
 
 - 2026-11-24: Task Board 1.3.1 groups open tasks above completed tasks in each section, preserving order within each group. Existing offline data and backups remain compatible.
 
