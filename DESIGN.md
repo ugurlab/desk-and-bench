@@ -21,6 +21,7 @@ Keep the rules below unless Ugur explicitly asks otherwise.
 - There is **no language switch** and no translated pages (`tr.html` or similar). Do not add one.
 - Users' own data may contain any language. Search in the apps must still work for non-English characters (for example, `izmir` finds `İzmir`).
 - **Exception: Study Goal Planner.** It is made for students, so the app itself has an English/Turkish switch (Ugur decided this on 2026-11-13). Its tool page, README, repository and commit messages stay in English. Do not add a language switch to any other tool unless Ugur asks.
+- **Exception: Carbohydrate Simulation Lab.** Also made for students, so the app has an English/Turkish switch (Ugur decided this on 2026-12-09); it starts in Turkish when the browser is set to Turkish. Its tool page, README, repository and commit messages stay in English.
 
 ## 2a. App header
 
@@ -142,6 +143,8 @@ Use the `:root` variables in `style.css`; do not write colours directly into HTM
 - Activity notes are stored locally when available. Storage failures must be visible. The book is educational; do not reproduce diagnostic scores or unsupported medical claims.
 
 ## 12. Change log
+
+- 2026-12-10: Added Carbohydrate Simulation Lab 1.0 (`ugurlab/carbohydrate-simulation-lab`) to Study Hall: structures and stereochemistry, ring forms (Haworth and chair), mutarotation, disaccharides, polysaccharide digestion, derivatives and an unknown-sugar test bench for undergraduates. English/Turkish switch (section 2 exception). Used online at `/carbohydrate-simulation-lab/app/` with a ZIP for offline use; no third-party code.
 
 - 2026-11-24: Task Board 1.3.1 groups open tasks above completed tasks in each section, preserving order within each group. Existing offline data and backups remain compatible.
 

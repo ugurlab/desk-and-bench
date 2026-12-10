@@ -20,13 +20,14 @@ This repository contains the catalogue website, not application source code. Eac
 | Protocol Notebook | https://ugurlab.github.io/protocol-notebook/ | https://github.com/ugurlab/protocol-notebook |
 | Enzyme Simulation Lab | https://ugurlab.github.io/enzyme-simulation-lab/ | https://github.com/ugurlab/enzyme-simulation-lab |
 | Drug Targets 3D | https://ugurlab.github.io/drug-targets-3d/ | https://github.com/ugurlab/drug-targets-3d |
+| Carbohydrate Simulation Lab | https://ugurlab.github.io/carbohydrate-simulation-lab/ | https://github.com/ugurlab/carbohydrate-simulation-lab |
 
 ## Adding a tool
 Create a separate repository, publish its Pages site and add the tool card to `index.html`. See section 9 of [DESIGN.md](DESIGN.md).
 New app versions are maintained in the app repository.
 `task-board.html` is a notice for an old address and links to the Task Board page.
 
-Everything is in English only, except the Study Goal Planner app, which also has Turkish because it is made for students (see DESIGN.md). No analytics or advertising scripts have been added.
+Everything is in English only, except the Study Goal Planner and Carbohydrate Simulation Lab apps, which also have Turkish because they are made for students (see DESIGN.md). No analytics or advertising scripts have been added.
 
 ## Credits
 The site was built by Ugur Comlekcioglu with ChatGPT (OpenAI) and Claude (Anthropic).
@@ -35,7 +36,7 @@ The site was built by Ugur Comlekcioglu with ChatGPT (OpenAI) and Claude (Anthro
 The site and all Desk & Bench tools are open source under the [MIT License](LICENSE). You are welcome to change and build on them, as long as you keep the copyright notice that credits the original author.
 ## Study Hall
 
-[Study Hall](https://ugurlab.github.io/desk-and-bench/study-hall.html) collects tools for students: Study Goal Planner, Enzyme Simulation Lab and Drug Targets 3D (each in its own repository) and the Desk&Bench publications hosted in this repository.
+[Study Hall](https://ugurlab.github.io/desk-and-bench/study-hall.html) collects tools for students: Study Goal Planner, Enzyme Simulation Lab, Drug Targets 3D and Carbohydrate Simulation Lab (each in its own repository) and the Desk&Bench publications hosted in this repository.
 
 - [Small Steps, Meaningful Progress](https://ugurlab.github.io/desk-and-bench/study-hall/small-steps.html): a condensed English adaptation of the ten themes in How to Improve Yourself?; 45 numbered pages and a cover, chapter navigation, page turns, full-text view and local activity notes.
 - Reader files: `study-hall/small-steps.html`, `reader.css`, `reader.js` and `book-data.js`. No build step or external runtime dependencies.
