@@ -16,6 +16,7 @@ This repository contains the catalogue website, not application source code. Eac
 | Habit Tracker | https://ugurlab.github.io/habit-tracker/ | https://github.com/ugurlab/habit-tracker |
 | Culture Collection | https://ugurlab.github.io/culture-collection/ | https://github.com/ugurlab/culture-collection |
 | ATLaS Solution Calculator | https://ugurlab.github.io/atlas-solution-calculator/ | https://github.com/ugurlab/atlas-solution-calculator |
+| ATLaS: Buffers | https://ugurlab.github.io/atlas-buffers/ | https://github.com/ugurlab/atlas-buffers |
 | Study Goal Planner | https://ugurlab.github.io/study-goal-planner/ | https://github.com/ugurlab/study-goal-planner |
 | Protocol Notebook | https://ugurlab.github.io/protocol-notebook/ | https://github.com/ugurlab/protocol-notebook |
 | Enzyme Simulation Lab | https://ugurlab.github.io/enzyme-simulation-lab/ | https://github.com/ugurlab/enzyme-simulation-lab |
