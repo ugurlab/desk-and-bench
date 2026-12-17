@@ -146,7 +146,7 @@ Use the `:root` variables in `style.css`; do not write colours directly into HTM
 
 ## 12. Change log
 
-- 2026-12-17: Added Lipid Simulation Lab 1.0 (`ugurlab/lipid-simulation-lab`) to Study Hall: fatty acid builder, triglycerides and saponification with a titration exercise, self-assembly (packing parameter, CMC) and membrane fluidity (Tm, cholesterol, DSC) for undergraduates. English/Turkish switch (section 2 exception). Used online at `/lipid-simulation-lab/app/` with a ZIP for offline use; no third-party code.
+- 2026-12-17: Added Lipid Simulation Lab 1.0 (`ugurlab/lipid-simulation-lab`) to Study Hall: fatty acid builder, triglycerides and saponification, and self-assembly in water for undergraduates. On the release day Ugur had it simplified (titration exercise, CMC and packing-parameter panels and the Membranes section removed) and kept the label 1.0; heading sizes in Lipid and Carbohydrate Simulation Lab were evened out at the same time. English/Turkish switch (section 2 exception). Used online at `/lipid-simulation-lab/app/` with a ZIP for offline use; no third-party code.
 
 - 2026-12-13: Added ATLaS: Buffers 0.1.0 (preview) (`ugurlab/atlas-buffers`) to the Bench shelf, next to ATLaS Solution Calculator: 32 documented recipes with reagent-form choice, stock amounts for a target pH from five published mixing tables (interpolation between rows only, no pH model), and 41 read-only buffer reference cards. Downloads use GitHub Release v0.1.0.
 - 2026-12-10 (2): At Ugur’s request the Mutarotation section was removed from Carbohydrate Simulation Lab on its release day, before it was shared; the lab now has six sections and, by his decision, stays version 1.0 (an agreed exception to replacing a published version).
