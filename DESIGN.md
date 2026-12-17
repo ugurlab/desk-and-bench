@@ -20,8 +20,10 @@ Keep the rules below unless Ugur explicitly asks otherwise.
 - **Everything is in English only:** the catalogue, the tool pages, the apps themselves, READMEs, commit messages and this file.
 - There is **no language switch** and no translated pages (`tr.html` or similar). Do not add one.
 - Users' own data may contain any language. Search in the apps must still work for non-English characters (for example, `izmir` finds `İzmir`).
-- **Exception: Study Goal Planner.** It is made for students, so the app itself has an English/Turkish switch (Ugur decided this on 2026-11-13). Its tool page, README, repository and commit messages stay in English. Do not add a language switch to any other tool unless Ugur asks.
+- **Exception: Study Goal Planner.** It is made for students, so the app itself has an English/Turkish switch (Ugur decided this on 2026-11-13). Its tool page, README, repository and commit messages stay in English.
+- **Exception: Lipid Simulation Lab.** Same rule as Carbohydrate Simulation Lab: the app has an English/Turkish switch (Ugur decided this on 2026-12-17); everything else stays in English. Do not add a language switch to any other tool unless Ugur asks.
 - **Exception: Carbohydrate Simulation Lab.** Also made for students, so the app has an English/Turkish switch (Ugur decided this on 2026-12-09); it starts in Turkish when the browser is set to Turkish. Its tool page, README, repository and commit messages stay in English.
+- **Exception: Lipid Simulation Lab.** Same rule as Carbohydrate Simulation Lab: the app has an English/Turkish switch (Ugur decided this on 2026-12-17); everything else stays in English.
 
 ## 2a. App header
 
@@ -143,6 +145,8 @@ Use the `:root` variables in `style.css`; do not write colours directly into HTM
 - Activity notes are stored locally when available. Storage failures must be visible. The book is educational; do not reproduce diagnostic scores or unsupported medical claims.
 
 ## 12. Change log
+
+- 2026-12-17: Added Lipid Simulation Lab 1.0 (`ugurlab/lipid-simulation-lab`) to Study Hall: fatty acid builder, triglycerides and saponification with a titration exercise, self-assembly (packing parameter, CMC) and membrane fluidity (Tm, cholesterol, DSC) for undergraduates. English/Turkish switch (section 2 exception). Used online at `/lipid-simulation-lab/app/` with a ZIP for offline use; no third-party code.
 
 - 2026-12-13: Added ATLaS: Buffers 0.1.0 (preview) (`ugurlab/atlas-buffers`) to the Bench shelf, next to ATLaS Solution Calculator: 32 documented recipes with reagent-form choice, stock amounts for a target pH from five published mixing tables (interpolation between rows only, no pH model), and 41 read-only buffer reference cards. Downloads use GitHub Release v0.1.0.
 - 2026-12-10 (2): At Ugur’s request the Mutarotation section was removed from Carbohydrate Simulation Lab on its release day, before it was shared; the lab now has six sections and, by his decision, stays version 1.0 (an agreed exception to replacing a published version).
