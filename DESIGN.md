@@ -146,6 +146,7 @@ Use the `:root` variables in `style.css`; do not write colours directly into HTM
 
 ## 12. Change log
 
+- 2026-12-18: ATLaS: Buffers 0.1.1 (preview): glacial acetic acid is given in mL with editable assay and density; pH tables let the user choose the stock volume (or Auto) or weigh components directly into the final volume. Card image, version and download updated; the ZIP is served from the tool's Pages site until a v0.1.1 Release is made.
 - 2026-12-17: Added Lipid Simulation Lab 1.0 (`ugurlab/lipid-simulation-lab`) to Study Hall: fatty acid builder, triglycerides and saponification, and self-assembly in water for undergraduates. On the release day Ugur had it simplified (titration exercise, CMC and packing-parameter panels and the Membranes section removed) and kept the label 1.0; heading sizes in Lipid and Carbohydrate Simulation Lab were evened out at the same time. English/Turkish switch (section 2 exception). Used online at `/lipid-simulation-lab/app/` with a ZIP for offline use; no third-party code.
 
 - 2026-12-13: Added ATLaS: Buffers 0.1.0 (preview) (`ugurlab/atlas-buffers`) to the Bench shelf, next to ATLaS Solution Calculator: 32 documented recipes with reagent-form choice, stock amounts for a target pH from five published mixing tables (interpolation between rows only, no pH model), and 41 read-only buffer reference cards. Downloads use GitHub Release v0.1.0.
